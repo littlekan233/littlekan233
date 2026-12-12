@@ -3,7 +3,7 @@
 ```
 
 # 你好！👋
-我是 小阚LittleKan，一个平平无奇得不能再平平无奇的初三生~~还是个啥子兼乐子~~
+我是 小阚LittleKan，在读高中生~~，还是个啥子兼乐子~~
 
 本人技术很差，望各位见谅qwq
 
@@ -44,45 +44,13 @@ mbti: "INFP"
 ![Vercel](https://img.shields.io/badge/Vercel-333?logo=vercel)
 ---
 ```
-[littlekan233@profile 01-aboutme] $ cat devices.yml
-```
-```yaml
-devices:
-  computer:
-    # 是台老机器了qwq
-    laptop: false
-    hardware:
-      motherboard: "ASRock B360M-HDV"
-      cpu:
-        model: "Intel Core i5-8400"
-        cores: 6
-        frequency: "2.8GHz"
-      mem:
-        ddr: 4
-        speed: 2666
-        size: "8GB"
-      gpu:
-        model: "NVIDIA GeForce GTX 1060"
-        gpumem: "6GB"
-      os: "Arch Linux"
-  phone:
-    name: "OPPO A5 活力版 5G / OPPO A5 Energy Edition 5G"
-    os: "ColorOS 16 (Android 16)"
-    soc: "mediatek"
-  router:
-    name: "Cudy TR3000"
-    os: "Kwrt 25.04 (OpenWrt, U-Boot mod)"
-```
----
-```
 [littlekan233@profile 01-aboutme] $ cd ..
 [littlekan233@profile ~] $ cat 02-projects.md
 ```
 ## 💻 项目
-> [!NOTE]
-> 因为中考最近没时间继续做w💦
+ - [lifuka-bot](https://github.com/EggyFly/lifuka-bot) - 基于 Koishi 的 蛋仔派对 bot 插件。
  - [power4init](https://github.com/littlekan233/power4init) - 一个用C++写的init wrapper，前期Codex帮忙写了些代码（ ~~并且readme还画了好多饼~~
- - [qq-wayland-screenshare](https://github.com/littlekan233/qq-wayland-screenshare) - 基于 [@xuwd1](https://github.com/xuwd1) 大佬的 [wemeet-wayland-screenshare](https://github.com/xuwd1/wemeet-wayland-screenshare) 项目二改的 hook 项目，为 QQ 提供 Wayland 下的屏幕共享支持。
+ - [qq-wayland-screenshare](https://github.com/littlekan233/qq-wayland-screenshare) - (code w/ ai) 通过 hook XShmGetImage 来让 QQ 能在 Linux Wayland 桌面环境下使用屏幕共享。
 ---
 ```
 [littlekan233@profile ~] $ cat 03-contact.md
@@ -90,8 +58,6 @@ devices:
 ## 📭 联系方式
 
 📧 电邮：[littlekan233@qq.com](mailto:littlekan233@qq.com)
-
-🐧 QQ：1952839455
 
 ---
 ```
